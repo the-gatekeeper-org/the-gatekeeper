@@ -1,6 +1,6 @@
 # The Gatekeeper
 
-Another take on digital circuit simulation
+Another take on digital circuit simulation.
 
 ## Warning
 
